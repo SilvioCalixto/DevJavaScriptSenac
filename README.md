@@ -1,15 +1,11 @@
-# DevJavaScriptSenac — material do curso Full Stack JavaScript do Senac (2026)
+# DevJavaScriptSenac
 
-Arquivo dos exercícios e materiais do curso de Desenvolvedor Full Stack JavaScript do Senac, reunidos entre janeiro e abril de 2026. Apesar do nome, o repositório não contém só front-end: ele mistura as frentes que o curso foi atravessando. É material de estudo, não um produto — vários exercícios estão incompletos ou com texto de preenchimento (lorem ipsum), como é comum em exercício de aula.
+Este repositório reúne o material do curso de Desenvolvedor Full Stack JavaScript que fiz no Senac, entre janeiro e abril de 2026. Apesar do nome, ele não tem só JavaScript — e nem só front-end. O curso foi atravessando várias frentes, e eu fui guardando tudo aqui, do jeito que produzia em aula.
 
-## O que tem aqui
+Na parte de front-end, as pastas `aula1/` a `aula5/` trazem os exercícios de HTML e CSS: links, listas, áudio e vídeo, margin e padding, wireframe. Também ficaram os sites de exercício que montei nesse período, como o `academia_silvio/`, com páginas de home, sobre, galeria e contato, além de `bancos-de--praca/`, `biografia/` e um exemplo de lightbox em jQuery.
 
-- **Front-end (HTML/CSS, um pouco de jQuery):** as pastas `aula1/` a `aula5/` (links, listas, áudio/vídeo, margin/padding, wireframe), os sites de exercício `academia_silvio/` (páginas home, sobre, galeria e contato, com um `envia.php` simples), `bancos-de--praca/`, `biografia/` e o exemplo de lightbox em `jquery/`.
-- **Banco de dados:** modelagens MER em arquivos `.mwb` do MySQL Workbench com as imagens exportadas (escola, hospital, hotel, entregas, veterinária etc.), scripts `.sql` correspondentes e PDFs das aulas de modelagem e cardinalidade.
-- **Lógica:** listas de exercícios em arquivos `.ALG` (vetores, matrizes e revisão).
+Quando o curso entrou em banco de dados, o repositório encheu de modelagens: os diagramas MER que desenhei no MySQL Workbench — escola, hospital, hotel, entregas, veterinária e vários outros — com as imagens exportadas e os scripts `.sql` correspondentes, além dos PDFs das aulas de modelagem e cardinalidade. E, na frente de lógica, ficaram as listas de exercícios em arquivos `.ALG`, trabalhando vetores, matrizes e revisão.
 
-## Como abrir
+É material de estudo, feito em sala, então tem exercício em diferentes estágios, como é normal em curso. Para mim, o valor dele é justamente esse: dá para enxergar o caminho inteiro que percorri naqueles meses, de uma página simples até modelar um banco de dados.
 
-- Sites e exercícios de front-end: abra o `index.html` da pasta desejada no navegador. O `envia.php` da academia só funciona com um servidor PHP local.
-- Scripts `.sql`: importe em um MySQL local. Os arquivos `.mwb` abrem no MySQL Workbench.
-- PDFs e imagens são material de consulta das aulas.
+Para abrir os sites e exercícios de front-end, carregue o `index.html` da pasta desejada no navegador — o formulário da academia usa um `envia.php` simples, que só funciona com um servidor PHP local. Os scripts `.sql` podem ser importados em um MySQL local, e os arquivos `.mwb` abrem no MySQL Workbench.
